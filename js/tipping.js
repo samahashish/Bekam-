@@ -39,7 +39,9 @@ calculateBtn.addEventListener("click", function () {
   }
 
   if (selectedService!== "taxi") {
-    tip = Math.round(tip / 5) *5;
+    tip = Math.round(tip / 5) * 5;
+  }
+    
 
   const total = billAmount + tip;
   const perPerson = total / numberOfPeople;
