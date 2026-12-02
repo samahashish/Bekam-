@@ -1,5 +1,6 @@
 // F7 Tipping Calculator
 // Written by Sama Hashish (19009882)
+alert ("javaScript is working !");
 
 
 const service = document.getElementById("service");
